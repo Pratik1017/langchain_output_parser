@@ -12,6 +12,7 @@ llm = HuggingFaceEndpoint(
     task="text-generation"
 )
 
+# done
 model = ChatHuggingFace(llm=llm)
 
 class Person(BaseModel):
